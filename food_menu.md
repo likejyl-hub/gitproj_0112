@@ -1,4 +1,8 @@
 Burger
 Pasta
-Pizza
+Pizza🍕
 Salad
+Espresso
+Americano
+Cafe Latte
+Green Tea
